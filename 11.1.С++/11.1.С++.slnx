@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="11.1.С++.vcxproj" Id="fdb5feaf-d7a3-46bb-9883-efe0c3b45588" />
+  <Project Path="UnitTest11.1.C++/UnitTest11.1.C++.vcxproj" />
+</Solution>
