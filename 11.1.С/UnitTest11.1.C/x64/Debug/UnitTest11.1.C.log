@@ -1,0 +1,7 @@
+﻿  UnitTest11.1.C.cpp
+D:\VS projects\11.1.С\11.1.c(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/UnitTest11.1.C.cpp')
+      D:\VS projects\11.1.С\11.1.c(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+  UnitTest11.1.C.vcxproj -> D:\VS projects\11.1.С\x64\Debug\UnitTest11.1.C.dll
