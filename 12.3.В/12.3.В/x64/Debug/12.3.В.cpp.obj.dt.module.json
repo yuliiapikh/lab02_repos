@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "12.3.В\\x64\\Debug\\12.3.В.obj",
+            "outputs": [
+                "12.3.В\\x64\\Debug\\12.3.В.cpp.obj.dt.module.json",
+                "12.3.В\\x64\\Debug\\12.3.В.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
