@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "UnitTest12.1.С++\\x64\\Debug\\12.1.C++.obj",
+            "outputs": [
+                "UnitTest12.1.С++\\x64\\Debug\\12.1.C++.cpp.obj.dt.module.json",
+                "UnitTest12.1.С++\\x64\\Debug\\12.1.C++.cpp.obj.dt.d.json",
+                "UnitTest12.1.С++\\x64\\Debug\\UnitTest12.1.С++.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

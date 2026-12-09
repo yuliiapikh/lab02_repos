@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest12.1.С++.cpp
+     Creating library D:\VS projects\12.1.C++\x64\Debug\UnitTest12.1.С++.lib and object D:\VS projects\12.1.C++\x64\Debug\UnitTest12.1.С++.exp
+LINK : warning LNK4232: name UnitTest12.1.С++.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest12.1.С++.vcxproj -> D:\VS projects\12.1.C++\x64\Debug\UnitTest12.1.С++.dll
